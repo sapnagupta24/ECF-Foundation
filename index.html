@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Earth Care Foundation (ECF)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+    </header>
+    <nav >
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">🤝 Get Involved</a></li>
+            <li><a href="#">💰 Donate</a></li>
+            <li><a href="#">📸 Gallery</a></li>
+            <li><a href="#">🗞️ Blog / News</a></li>
+            <li><a href="#">Transparency & Reports</a></li>
+            <li><a href="#">📞 Contact Us</a></li>
+            <li><a href="#">Technical & Design Essentials</a></li>
+        </ul>
+    </nav>
+
+    <div class="banner">
+        <img src="img1.png" class="slide">
+        <img src="img2.png" class="slide">
+        <img src="img3.png" class="slide">
+        <img src="img4.png" class="slide">
+        <img src="img5.png" class="slide">
+    </div>
+
+    <div class="main">
+        <div class="heading">
+        <div>
+            <h4 id="h4">Testimonials</h4>
+            <h2 id="h2">Video Testimonials</h2>
+        </div>
+        <div id="head">
+            <h4 id="h4">Testimonials</h4>
+            <h2 id="h2">Happy Students & Feedbacks</h2>
+        </div>
+        </div>
+        <div class="box">
+        <div class="box1">
+            <h1 id="h1">Apply for scholarship</h1>
+            <p id="p">Fill up the form for taking up any course with us and become eligible for award of scholarship depending
+                upon certain criterion of selection.
+            </p>
+            <button class="btn">Apply Now</button>
+        </div>
+        <div class="box2">
+            <h1>Donate</h1>
+            <p>
+                Your small help can transform the life of the poor and underprivileged youth of our nation. It’s time to
+                GIVE BACK TO OUR OWN INDIA!
+            </p>
+            <button class="btn">Donate Now</button>
+        </div>
+        </div>
+    </div>
+    <script>
+        let slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+            let slides = document.getElementsByClassName("slide");
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) { slideIndex = 1; }
+            slides[slideIndex - 1].style.display = "block";
+            setTimeout(showSlides, 2500);
+        }
+    </script>
+
+    </script>
+</body>
+
+</html>
